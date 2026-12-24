@@ -41,7 +41,7 @@ W₂          ← InitWeights [3 8] 42
 LearningRate ← 0.0005
 Niters       ← 500
 
-Softmax     ← ÷/+.(˜ⁿe) $SoftmaxOut
+Softmax     ← ÷/+⟜∘(˜ⁿe) $SoftmaxOut
 ReLU        ← ↥ 0 $ReLUOut
 Matmul      ← ⍉≡≡(/+/×)⊞⊟⍉ $MxOut
 Argmax      ← ⊚⦷⊸/↥
